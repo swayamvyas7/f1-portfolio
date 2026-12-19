@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-team="ferrari">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swayam Vyas — Full-Stack Developer</title>
+  <meta name="description" content="Swayam Vyas — full-stack developer racing at the apex of web, cloud & AI-powered security. F1-themed portfolio." />
+  <meta property="og:title" content="Swayam Vyas — Full-Stack Developer" />
+  <meta property="og:description" content="Full-stack engineer. Frontend, backend, DevOps & cloud. Previously built an AI-powered offensive-security platform." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏎️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,700;1,900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ START LIGHTS INTRO ══ -->
+  <div id="lights" aria-hidden="true">
+    <div class="gantry">
+      <div class="pod"><span class="bulb"></span><span class="bulb"></span></div>
+      <div class="pod"><span class="bulb"></span><span class="bulb"></span></div>
+      <div class="pod"><span class="bulb"></span><span class="bulb"></span></div>
+      <div class="pod"><span class="bulb"></span><span class="bulb"></span></div>
+      <div class="pod"><span class="bulb"></span><span class="bulb"></span></div>
+    </div>
+    <p class="lights-caption">FORMATION LAP…</p>
+    <p class="lights-skip">tap anywhere to skip</p>
+  </div>
+
+  <!-- ══ HEADER / PIT WALL ══ -->
+  <header class="top" id="top">
+    <a href="#home" class="logo">SV<span class="logo-num">23</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#driver">Driver</a>
+      <a href="#telemetry">Telemetry</a>
+      <a href="#season">Season</a>
+      <a href="#garage">Garage</a>
+      <a href="#podium">Podium</a>
+      <a href="#radio" class="nav-radio">Team Radio</a>
+    </nav>
+
+    <div class="top-right">
+      <div class="team-switch" role="group" aria-label="Choose your team">
+        <button class="team-btn" data-team="ferrari" title="Scuderia Ferrari mode">FER</button>
+        <button class="team-btn" data-team="mercedes" title="Mercedes-AMG Petronas mode">MER</button>
+      </div>
+      <div class="session-clock" title="Session time"><span class="live-dot"></span><span id="clock">00:00.0</span></div>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══ HERO ══ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="big-num">23</span>
+        <span class="speedline sl-1"></span>
+        <span class="speedline sl-2"></span>
+        <span class="speedline sl-3"></span>
+      </div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal"><span class="flag-chip"></span> HYDERABAD, IN &nbsp;•&nbsp; FULL-STACK DEVELOPER &nbsp;•&nbsp; CAR #23</p>
+        <h1 class="reveal">SWAYAM<br /><span class="accent">VYAS</span></h1>
+        <p class="sub reveal">Full-stack engineer racing at the apex of <strong>web</strong>, <strong>cloud</strong> &amp; <strong>AI-powered security</strong>. Frontend to backend to the pit lane of DevOps — I build the whole car.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-primary" href="#garage">Enter the Garage</a>
+          <a class="btn btn-ghost" href="#radio">📻 Team Radio</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Microservices at SecNode</span></div>
+          <div class="stat"><span class="stat-num">4</span><span class="stat-label">Teams raced for</span></div>
+          <div class="stat"><span class="stat-num">P2</span><span class="stat-label">Best hackathon finish</span></div>
+          <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Laps of caffeine</span></div>
+        </div>
+      </div>
+      <div class="kerb" aria-hidden="true"></div>
+    </section>
+
+    <!-- ══ TICKER ══ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="tickerTrack">
+        <span>REACT</span><span>•</span><span>NEXT.JS</span><span>•</span><span>TYPESCRIPT</span><span>•</span>
+        <span>NODE.JS</span><span>•</span><span>FASTAPI</span><span>•</span><span>PYTHON</span><span>•</span>
+        <span>POSTGRESQL</span><span>•</span><span>MONGODB</span><span>•</span><span>DOCKER</span><span>•</span>
+        <span>KUBERNETES</span><span>•</span><span>TERRAFORM</span><span>•</span><span>AWS</span><span>•</span>
+        <span>ARGOCD</span><span>•</span><span>REDIS</span><span>•</span><span>LLM PIPELINES</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- ══ S1 · DRIVER PROFILE ══ -->
+    <section class="section" id="driver">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sector-chip">S1</span>
+          <h2>DRIVER PROFILE</h2>
+          <span class="head-line"></span>
+        </div>
+        <div class="driver-grid">
+          <div class="driver-card reveal">
+            <div class="dc-top">
+              <span class="dc-num">23</span>
+              <span class="dc-flag" title="India">IND</span>
+            </div>
+            <h3 class="dc-name">SWAYAM VYAS</h3>
+            <ul class="dc-facts">
+              <li><span>Team</span><strong>SecNode</strong></li>
+              <li><span>Role</span><strong>Full-Stack Engineer</strong></li>
+              <li><span>Base</span><strong>Hyderabad, India</strong></li>
+              <li><span>Academy</span><strong>BS-MS CS · 2023–2027</strong></li>
+              <li><span>Status</span><strong class="on-track">● ON TRACK</strong></li>
+            </ul>
+            <div class="dc-teams">
+              <span class="mini-livery ferrari" title="Tifosi at heart">🐎 Tifosi</span>
+              <span class="mini-livery mercedes" title="Silver Arrows too">★ Silver Arrows</span>
+            </div>
+          </div>
+          <div class="bio reveal">
+            <p>I'm a full-stack developer who treats software like a race weekend: <strong>qualifying pace on the frontend, race pace on the backend, and a pit crew's discipline in DevOps</strong>.</p>
+            <p>Most recently I built an <strong>AI-powered offensive-security SaaS at SecNode</strong> — a multi-tenant platform of 15+ microservices (FastAPI, Bun, Next.js) running on AWS EKS with Terraform and ArgoCD GitOps. I've shipped attack-surface scanning pipelines, OSINT recon tooling, CVE threat-intel correlation, and the CI/CD that keeps it all on track.</p>
+            <p>Before that: SSR products with Next.js + Flask, MERN platforms for ed-tech, and AI/ML projects from disaster prediction to mental-health chatbots. I like hard problems, fast feedback loops, and clean racing.</p>
+            <p class="bio-f1">Off the keyboard? I'm watching F1. Ferrari has my heart, Mercedes has my respect — my code has both of their liveries. Hit the <strong>FER/MER switch</strong> up top. 🏁</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ S2 · TELEMETRY (SKILLS) ══ -->
+    <section class="section alt" id="telemetry">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sector-chip">S2</span>
+          <h2>TELEMETRY <span class="head-sub">// SKILLS</span></h2>
+          <span class="head-line"></span>
+        </div>
+
+        <div class="tyre-legend reveal">
+          <span><i class="compound soft"></i> SOFT — race pace, daily driver</span>
+          <span><i class="compound medium"></i> MEDIUM — solid stints</span>
+          <span><i class="compound hard"></i> HARD — durable, deployed when needed</span>
+        </div>
+
+        <div class="telemetry-grid">
+          <div class="tele-box reveal">
+            <h3>⚡ POWER UNIT <span>// Languages</span></h3>
+            <div class="chips">
+              <span class="chip"><i class="compound soft"></i>TypeScript</span>
+              <span class="chip"><i class="compound soft"></i>JavaScript</span>
+              <span class="chip"><i class="compound soft"></i>Python</span>
+              <span class="chip"><i class="compound medium"></i>C++</span>
+              <span class="chip"><i class="compound medium"></i>Java</span>
+              <span class="chip"><i class="compound medium"></i>SQL</span>
+            </div>
+          </div>
+          <div class="tele-box reveal">
+            <h3>🪶 AERO PACKAGE <span>// Frontend</span></h3>
+            <div class="chips">
+              <span class="chip"><i class="compound soft"></i>React</span>
+              <span class="chip"><i class="compound soft"></i>Next.js (SSR)</span>
+              <span class="chip"><i class="compound soft"></i>HTML/CSS</span>
+              <span class="chip"><i class="compound medium"></i>Tailwind</span>
+              <span class="chip"><i class="compound medium"></i>TanStack Query</span>
+              <span class="chip"><i class="compound medium"></i>Redux</span>
+            </div>
+          </div>
+          <div class="tele-box reveal">
+            <h3>🔧 ENGINE <span>// Backend</span></h3>
+            <div class="chips">
+              <span class="chip"><i class="compound soft"></i>Node.js</span>
+              <span class="chip"><i class="compound soft"></i>Express</span>
+              <span class="chip"><i class="compound soft"></i>FastAPI</span>
+              <span class="chip"><i class="compound medium"></i>NestJS</span>
+              <span class="chip"><i class="compound medium"></i>Flask</span>
+              <span class="chip"><i class="compound soft"></i>REST APIs</span>
+              <span class="chip"><i class="compound medium"></i>WebSockets/SSE</span>
+            </div>
+          </div>
+          <div class="tele-box reveal">
+            <h3>🛠️ PIT CREW <span>// DevOps &amp; Cloud</span></h3>
+            <div class="chips">
+              <span class="chip"><i class="compound soft"></i>Docker</span>
+              <span class="chip"><i class="compound soft"></i>Git &amp; GitHub Actions</span>
+              <span class="chip"><i class="compound medium"></i>Kubernetes / EKS</span>
+              <span class="chip"><i class="compound medium"></i>Terraform</span>
+              <span class="chip"><i class="compound medium"></i>ArgoCD / GitOps</span>
+              <span class="chip"><i class="compound medium"></i>AWS</span>
+              <span class="chip"><i class="compound soft"></i>Linux</span>
+              <span class="chip"><i class="compound medium"></i>Vercel</span>
+            </div>
+          </div>
+          <div class="tele-box reveal">
+            <h3>🧠 RACE STRATEGY <span>// Data &amp; AI</span></h3>
+            <div class="chips">
+              <span class="chip"><i class="compound soft"></i>PostgreSQL</span>
+              <span class="chip"><i class="compound soft"></i>MongoDB</span>
+              <span class="chip"><i class="compound medium"></i>Redis</span>
+              <span class="chip"><i class="compound medium"></i>Prisma</span>
+              <span class="chip"><i class="compound soft"></i>LLM Integration</span>
+              <span class="chip"><i class="compound medium"></i>RAG / pgvector</span>
+              <span class="chip"><i class="compound medium"></i>Celery / Job Queues</span>
+            </div>
+          </div>
+          <div class="tele-box reveal">
+            <h3>🛡️ SAFETY CAR <span>// Security</span></h3>
+            <div class="chips">
+              <span class="chip"><i class="compound soft"></i>EASM / Attack Surface</span>
+              <span class="chip"><i class="compound medium"></i>DAST Pipelines</span>
+              <span class="chip"><i class="compound medium"></i>OSINT Recon</span>
+              <span class="chip"><i class="compound medium"></i>Threat Intel / CVE</span>
+              <span class="chip"><i class="compound medium"></i>Multi-tenant RLS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ S3 · SEASON (EXPERIENCE) ══ -->
+    <section class="section" id="season">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sector-chip">S3</span>
+          <h2>SEASON CALENDAR <span class="head-sub">// EXPERIENCE</span></h2>
+          <span class="head-line"></span>
+        </div>
+
+        <div class="timeline">
+          <article class="round reveal current">
+            <div class="round-tag"><span class="round-num">R4</span><span class="round-date">FEB — SEP 2026</span><span class="round-badge">🏆 LEADER</span></div>
+            <h3>SecNode <span class="round-role">// Full-Stack Engineer</span></h3>
+            <ul>
+              <li>Building a <strong>multi-tenant, AI-powered offensive-security SaaS</strong> — 15+ microservices (FastAPI, Bun/Hono, Next.js) on AWS EKS.</li>
+              <li>Shipped the <strong>EASM findings import pipeline with automatic CVE correlation</strong> into the red-team recon service.</li>
+              <li>Built &amp; hardened production paths: scanner proxy routes, fail-fast secret validation, rate limiting, broker-failure handling.</li>
+              <li>Drove a <strong>CI/CD overhaul</strong> — GitHub Actions, ruff, pytest gates — and work with Terraform + ArgoCD GitOps infra.</li>
+              <li>Migrating scan orchestration from Celery to <strong>Hatchet</strong> workflows.</li>
+            </ul>
+            <div class="round-tags"><span>FastAPI</span><span>Next.js</span><span>PostgreSQL</span><span>K8s</span><span>Terraform</span><span>LLM</span></div>
+          </article>
+
+          <article class="round reveal">
+            <div class="round-tag"><span class="round-num">R3</span><span class="round-date">NOV 2025 — 2026</span></div>
+            <h3>BlackStack Automation <span class="round-role">// AI Associate</span></h3>
+            <ul>
+              <li>Customized AI models and took them from prototype to <strong>production-ready</strong>.</li>
+            </ul>
+            <div class="round-tags"><span>Python</span><span>LLMs</span><span>Model Ops</span></div>
+          </article>
+
+          <article class="round reveal">
+            <div class="round-tag"><span class="round-num">R2</span><span class="round-date">AUG — OCT 2025</span></div>
+            <h3>BlackStack Automation <span class="round-role">// Full-Stack Developer</span></h3>
+            <ul>
+              <li>Built an <strong>SSR portfolio-builder product</strong> with Next.js — SEO-friendly, fast, template-driven.</li>
+              <li>RESTful APIs in Python Flask; auth &amp; data on Firebase (Firestore/Auth).</li>
+              <li>Users pick a template, fill a form, and instantly get a <strong>shareable personalized portfolio link</strong>. (Yes — I built portfolio builders before building my own. Strategy.)</li>
+            </ul>
+            <div class="round-tags"><span>Next.js</span><span>Flask</span><span>Firebase</span></div>
+          </article>
+
+          <article class="round reveal">
+            <div class="round-tag"><span class="round-num">R1</span><span class="round-date">JAN — APR 2025</span></div>
+            <h3>Knowvation Learnings <span class="round-role">// Full-Stack Developer Intern</span></h3>
+            <ul>
+              <li>Built an <strong>open-source digital certification portal</strong> (MERN) — secure issuance &amp; verification of certificates.</li>
+              <li>Authentication, dynamic certificate generation, API/database optimization for scale.</li>
+            </ul>
+            <div class="round-tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node</span></div>
+          </article>
+
+          <article class="round reveal karting">
+            <div class="round-tag"><span class="round-num">🏁</span><span class="round-date">KARTING YEARS</span></div>
+            <h3>College Result Portal <span class="round-role">// Team Lead · VVISM</span></h3>
+            <ul>
+              <li>Led a team building a MERN result portal — backend, DB design, API integration, and keeping the whole crew on schedule.</li>
+            </ul>
+            <div class="round-tags"><span>MERN</span><span>Leadership</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ S4 · THE GARAGE (PROJECTS) ══ -->
+    <section class="section alt" id="garage">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sector-chip">S4</span>
+          <h2>THE GARAGE <span class="head-sub">// PROJECTS</span></h2>
+          <span class="head-line"></span>
+        </div>
+
+        <div class="garage-grid">
+          <article class="car-card featured reveal">
+            <div class="car-top"><span class="car-badge">⭐ FLAGSHIP · DAY JOB RIDE</span></div>
+            <h3>SecNode Platform</h3>
+            <p>Multi-tenant AI-powered offensive-security SaaS. Attack-surface discovery (EASM), DAST, OSINT red-team recon, and CVE threat-intel correlation — all orchestrated across 15+ microservices with LLM-driven analysis, PostgreSQL row-level-security tenancy, and GitOps deploys to AWS EKS.</p>
+            <ul class="car-points">
+              <li>EASM findings → CVE correlation pipeline (my baby 👶)</li>
+              <li>FastAPI + Bun/Hono services behind an HMAC-asserting auth gateway</li>
+              <li>Terraform IaC, ArgoCD GitOps, GitHub Actions CI/CD</li>
+            </ul>
+            <div class="round-tags"><span>FastAPI</span><span>Next.js</span><span>Bun</span><span>PostgreSQL</span><span>Redis</span><span>Kubernetes</span><span>Terraform</span><span>LLM</span></div>
+          </article>
+
+          <article class="car-card reveal">
+            <h3>DisasterGuard</h3>
+            <p>AI-driven disaster prediction — a CNN processes live satellite imagery while an anomaly model watches meteorological data, firing early-warning alerts to users and NGOs for evacuation planning.</p>
+            <div class="round-tags"><span>Python</span><span>Deep Learning</span><span>NLP</span><span>React</span><span>Node</span></div>
+          </article>
+
+          <article class="car-card reveal">
+            <h3>REBOUND</h3>
+            <p>Mental-health platform for students: anonymous support threads with AI negativity filtering, a Gemini-powered AI therapist chatbot, and relaxing games. Full MERN build.</p>
+            <div class="round-tags"><span>React</span><span>Node</span><span>MongoDB</span><span>Gemini</span></div>
+          </article>
+
+          <article class="car-card reveal">
+            <h3>Portfolio Builder</h3>
+            <p>SSR product at BlackStack — pick a template, fill a form, get an instant shareable portfolio site. Next.js frontend, Flask APIs, Firebase auth &amp; storage.</p>
+            <div class="round-tags"><span>Next.js</span><span>Flask</span><span>Firebase</span></div>
+          </article>
+
+          <article class="car-card reveal">
+            <h3>Certification Portal</h3>
+            <p>Open-source digital certification platform — secure issuance, verification, and dynamic generation of certificates at Knowvation.</p>
+            <div class="round-tags"><span>MERN</span><span>Open Source</span></div>
+          </article>
+
+          <article class="car-card reveal">
+            <h3>College Result Portal</h3>
+            <p>MERN portal where students view and download results. Led the team: backend, database design, API integration.</p>
+            <div class="round-tags"><span>MERN</span><span>Team Lead</span></div>
+          </article>
+        </div>
+
+        <p class="garage-more reveal">More machinery in the workshop → <a href="https://github.com/swayamvyas7" target="_blank" rel="noopener">github.com/swayamvyas7</a></p>
+      </div>
+    </section>
+
+    <!-- ══ PODIUM (ACHIEVEMENTS + EDUCATION) ══ -->
+    <section class="section" id="podium">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sector-chip">🏆</span>
+          <h2>PODIUM <span class="head-sub">// ACHIEVEMENTS</span></h2>
+          <span class="head-line"></span>
+        </div>
+
+        <div class="podium-wrap reveal">
+          <div class="podium">
+            <div class="step p2">
+              <span class="step-pos">P2</span>
+              <span class="step-title">CRACKATHON</span>
+              <span class="step-sub">Hackathon · VVISM</span>
+              <div class="step-block b2"></div>
+            </div>
+            <div class="step p1">
+              <span class="step-pos">P1</span>
+              <span class="step-title">RESERVED</span>
+              <span class="step-sub">for what's next 😏</span>
+              <div class="step-block b1"></div>
+            </div>
+            <div class="step p3">
+              <span class="step-pos">P22</span>
+              <span class="step-title">NATIONAL HACKATHON</span>
+              <span class="step-sub">BITS Hyderabad · 22nd of the nation</span>
+              <div class="step-block b3"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="academy reveal">
+          <div class="academy-card">
+            <h3>🎓 DRIVER ACADEMY</h3>
+            <p><strong>BS-MS Computer Science</strong> — Vishwa Vishwani Institute of Systems and Management, Hyderabad</p>
+            <p class="academy-dates">Rookie contract: 2023 — 2027</p>
+          </div>
+          <div class="academy-card">
+            <h3>📜 SUPERLICENCE POINTS</h3>
+            <p>Web Development (MERN) — 100xDevs &nbsp;·&nbsp; AI-ML Workshop &nbsp;·&nbsp; C Workshop</p>
+            <p class="academy-dates">LeetCode grind: <a href="https://leetcode.com/u/swayyy7/" target="_blank" rel="noopener">leetcode.com/u/swayyy7</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ TEAM RADIO (CONTACT) ══ -->
+    <section class="section alt" id="radio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sector-chip">📻</span>
+          <h2>TEAM RADIO <span class="head-sub">// CONTACT</span></h2>
+          <span class="head-line"></span>
+        </div>
+
+        <div class="radio-wrap reveal">
+          <div class="radio-msg">
+            <span class="radio-label">🔊 SWAYAM — TEAM RADIO</span>
+            <p class="radio-text">"Box, box. Got a project, a role, or just want to argue about the 2021 Abu Dhabi GP? <strong>My radio is always open.</strong>"</p>
+          </div>
+          <div class="radio-links">
+            <a class="radio-btn" href="mailto:swayamvyas23@gmail.com"><span class="rb-ico">✉</span> swayamvyas23@gmail.com</a>
+            <a class="radio-btn" href="https://github.com/swayamvyas7" target="_blank" rel="noopener"><span class="rb-ico">⌥</span> github.com/swayamvyas7</a>
+            <a class="radio-btn" href="https://linkedin.com/in/swayam-vyas-027b77283" target="_blank" rel="noopener"><span class="rb-ico">in</span> LinkedIn</a>
+            <a class="radio-btn" href="https://leetcode.com/u/swayyy7/" target="_blank" rel="noopener"><span class="rb-ico">{ }</span> LeetCode</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="checkered" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <p class="footer-quote">"It's lights out and away we go."</p>
+      <p class="footer-meta">© 2026 Swayam Vyas · Built with caffeine, DRS enabled · No frameworks were harmed — this site is hand-built HTML/CSS/JS</p>
+    </div>
+  </footer>
+
+  <!-- ══ FASTEST LAP TOAST ══ -->
+  <div id="fastestLap" class="fastest-lap" role="status">
+    <span class="fl-ico">⏱</span>
+    <div><strong>FASTEST LAP</strong><br />You reached the finish line. Swayam Vyas — purple sector. 🟣</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
